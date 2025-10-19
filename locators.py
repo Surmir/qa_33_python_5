@@ -5,7 +5,7 @@ class MainPageLocators():
     #заголовок главной страницы
     MAIN_PAGE = (By.XPATH, ".//h1[text()='Соберите бургер']")
     #кнопка'Войти в аккаунт'
-    BUTTON_ENTER_ACCAUNT_PAGE = (By.XPATH, ".//button[text()='Войти в аккаунт']")
+    BUTTON_ENTER_ACCAUNT = (By.XPATH, ".//button[text()='Войти в аккаунт']")
     #кнопка'Личный Кабинет'
     BUTTON_PROFILE = (By.XPATH, ".//p[text()='Личный Кабинет']")
     #логотип'Stellar Burgers'
@@ -36,7 +36,7 @@ class RegistrationPageLocators():
     #сообщение об ошибке'Некорректный пароль'
     ERROR_PASSWORD_MESSAGE = (By.XPATH, ".//P[text()='Некорректный пароль']")
     #кнопка'Войти'
-    BUTTON_ENTER_ACCAUNT_PAGE = (By.XPATH, ".//a[text()='Войти']")
+    BUTTON_ENTER_ACCAUNT = (By.XPATH, ".//a[text()='Войти']")
 
 
 class LoginPageLocators():
@@ -54,7 +54,7 @@ class ForgoutPasswordPageLocators():
     #заголовок страницы восстановления пароля
     LOGIN_PAGE = (By.XPATH, ".//h2[text()='Восстановление пароля']")
     #кнопка'Войти'
-    BUTTON_ENTER_ACCAUNT_PAGE = (By.XPATH, ".//a[text()='Войти']")
+    BUTTON_ENTER_ACCAUNT = (By.XPATH, ".//a[text()='Войти']")
 
 
 class ProfilePageLocators():
