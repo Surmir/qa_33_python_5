@@ -4,7 +4,7 @@ from url import Url
 from data import RegisteredData
 from locators import LoginPageLocators
 
-
+#запуск браузера
 @pytest.fixture
 def driver():
     driver = webdriver.Chrome()
@@ -13,6 +13,7 @@ def driver():
 
     driver.quit()
 
+#запуск браузера с авторизацией
 @pytest.fixture
 def driver_login(driver):
     driver.get(Url.LOGIN_PAGE)
@@ -23,6 +24,7 @@ def driver_login(driver):
 
     return driver
 
+#запуск браузера с переходом на главную страницу сайта
 @pytest.fixture
 def driver_main_page(driver):
     driver.get(Url.MAIN_PAGE)
