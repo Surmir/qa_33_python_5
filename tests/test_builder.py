@@ -5,6 +5,7 @@ from locators import MainPageLocators
 
 class TestBuilder():
 
+    #4.1 работает переход к разделу «Начинки»
     def test_transition_from_buns_to_topping(self, driver_main_page):
         driver = driver_main_page
 
@@ -16,6 +17,7 @@ class TestBuilder():
 
         assert topping_section.is_displayed()
 
+    #4.2 работает переход к разделу «Соусы»
     def test_transition_from_topping_to_sauces(self, driver_main_page):
         driver = driver_main_page
 
@@ -31,6 +33,7 @@ class TestBuilder():
 
         assert sauces_section.is_displayed()
 
+    #4.3 работает переход к разделу «Булки»
     def test_transition_from_sauces_to_buns(self, driver_main_page):
         driver = driver_main_page
 

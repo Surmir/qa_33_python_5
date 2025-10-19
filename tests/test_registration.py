@@ -7,6 +7,7 @@ from locators import RegistrationPageLocators, LoginPageLocators
 
 class TestRegistration():
 
+    #1.1 успешная регистрация
     def test_success_registr(self, driver):
         driver.get(Url.REGISTRATION_PAGE)
 
@@ -19,6 +20,7 @@ class TestRegistration():
 
         assert driver.current_url == Url.LOGIN_PAGE
 
+    #1.2 появление ошибки при некорректном пароле
     def test_error_password(self, driver):
         driver.get(Url.REGISTRATION_PAGE)
 

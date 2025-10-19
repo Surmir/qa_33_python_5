@@ -7,6 +7,7 @@ from locators import MainPageLocators, RegistrationPageLocators, LoginPageLocato
 
 class TestLogin():
 
+    #2.1 вход по кнопке «Войти в аккаунт» на главной странице
     def test_enter_button_enter_accaunt_on_main_page(self, driver):
         driver.get(Url.MAIN_PAGE)
 
@@ -22,6 +23,7 @@ class TestLogin():
 
         assert driver.current_url == Url.MAIN_PAGE
 
+    #2.2 вход через кнопку «Личный кабинет» на главной странице
     def test_enter_button_profile_on_main_page(self, driver):
         driver.get(Url.MAIN_PAGE)
 
@@ -37,6 +39,7 @@ class TestLogin():
 
         assert driver.current_url == Url.MAIN_PAGE
 
+    #2.3 вход через кнопку в форме регистрации
     def test_enter_button_enter_accaunt_on_registr_page(self, driver):
         driver.get(Url.REGISTRATION_PAGE)
 
@@ -52,6 +55,7 @@ class TestLogin():
 
         assert driver.current_url == Url.MAIN_PAGE
 
+    #2.4 вход через кнопку в форме восстановления пароля
     def test_enter_button_enter_accaunt_on_forgot_password_page(self, driver):
         driver.get(Url.FORGOT_PASSWORD_PAGE)
 
