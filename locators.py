@@ -8,10 +8,6 @@ class MainPageLocators():
     BUTTON_ENTER_ACCAUNT = (By.XPATH, ".//button[text()='Войти в аккаунт']")
     #кнопка'Личный Кабинет'
     BUTTON_PROFILE = (By.XPATH, ".//p[text()='Личный Кабинет']")
-    #логотип'Stellar Burgers'
-    LOGOTIP = (By.XPATH, ".//div[@class='AppHeader_header__logo__2D0X2']")
-    #кнопка'Конструктор'
-    BUTTON_BUILDER = (By.XPATH, ".//p[text()='Конструктор']")
     #переходы по секции конструктора
     BUNS_BUTTON = (By.XPATH, ".//span[text()='Булки']")
     SAUCES_BUTTON = (By.XPATH, ".//span[text()='Соусы']")
@@ -62,3 +58,7 @@ class ProfilePageLocators():
     PROFILE_PAGE = (By.XPATH, ".//a[text()='Профиль']")
     #кнопка'Выход'
     BUTTON_LOGOUT = (By.XPATH, ".//button[text()='Выход']")
+    #логотип'Stellar Burgers'
+    LOGOTIP = (By.XPATH, ".//div[@class='AppHeader_header__logo__2D0X2']")
+    #кнопка'Конструктор'
+    BUTTON_BUILDER = (By.XPATH, ".//p[text()='Конструктор']")
