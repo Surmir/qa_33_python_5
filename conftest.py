@@ -20,3 +20,5 @@ def driver_login(driver):
     driver.find_element(*LoginPageLocators.FIELD_EMAIL).send_keys(RegisteredData.EMAIL)
     driver.find_element(*LoginPageLocators.FIELD_PASSWORD).send_keys(RegisteredData.PASSWORD)
     driver.find_element(*LoginPageLocators.BUTTON_LOGIN).click()
+
+    return driver
