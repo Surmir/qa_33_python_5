@@ -22,3 +22,9 @@ def driver_login(driver):
     driver.find_element(*LoginPageLocators.BUTTON_LOGIN).click()
 
     return driver
+
+@pytest.fixture
+def driver_main_page(driver):
+    driver.get(Url.MAIN_PAGE)
+
+    return driver
