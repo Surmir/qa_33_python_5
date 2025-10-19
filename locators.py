@@ -59,6 +59,6 @@ class ProfilePageLocators():
     #кнопка'Выход'
     BUTTON_LOGOUT = (By.XPATH, ".//button[text()='Выход']")
     #логотип'Stellar Burgers'
-    LOGOTIP = (By.XPATH, ".//div[@class='AppHeader_header__logo__2D0X2']")
+    LOGOTIP_BUTTON = (By.XPATH, ".//div[@class='AppHeader_header__logo__2D0X2']")
     #кнопка'Конструктор'
     BUTTON_BUILDER = (By.XPATH, ".//p[text()='Конструктор']")
