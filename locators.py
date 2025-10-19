@@ -1,6 +1,6 @@
 from selenium.webdriver.common.by import By
 
-
+#локаторы для главной страницы
 class MainPageLocators():
     #заголовок главной страницы
     MAIN_PAGE = (By.XPATH, ".//h1[text()='Соберите бургер']")
@@ -17,7 +17,7 @@ class MainPageLocators():
     SAUCES_SECTION = (By.XPATH, ".//h2[text()='Соусы']")
     TOPPINGS_SECTION = (By.XPATH, ".//h2[text()='Начинки']")
 
-
+#локаторы для страницы регистрации
 class RegistrationPageLocators():
     #заголовок страницы регистрации
     REGISTR_PAGE = (By.XPATH, ".//h2[text()='Регистрация']")
@@ -34,7 +34,7 @@ class RegistrationPageLocators():
     #кнопка'Войти'
     BUTTON_ENTER_ACCAUNT = (By.XPATH, ".//a[text()='Войти']")
 
-
+#локаторы для страницы авторизации
 class LoginPageLocators():
     #заголовок страницы авторизации
     LOGIN_PAGE = (By.XPATH, ".//h2[text()='Вход']")
@@ -45,14 +45,14 @@ class LoginPageLocators():
     #кнопка'Войти'
     BUTTON_LOGIN = (By.XPATH, ".//button[text()='Войти']")
 
-
+#локаторы для страницы восстановлеения пароля
 class ForgoutPasswordPageLocators():
     #заголовок страницы восстановления пароля
     LOGIN_PAGE = (By.XPATH, ".//h2[text()='Восстановление пароля']")
     #кнопка'Войти'
     BUTTON_ENTER_ACCAUNT = (By.XPATH, ".//a[text()='Войти']")
 
-
+#локаторы для страницы личного кабинета
 class ProfilePageLocators():
     #заголовок страницы личного кабинета
     PROFILE_PAGE = (By.XPATH, ".//a[text()='Профиль']")
