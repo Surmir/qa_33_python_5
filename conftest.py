@@ -24,9 +24,12 @@ def driver_login(driver):
 
     return driver
 
-#запуск браузера с переходом на главную страницу сайта
-@pytest.fixture
-def driver_main_page(driver):
+#запуск браузера с переходом на главную страницу сайта(для множества тестов без закрытия страницы)
+@pytest.fixture(scope='class')
+def driver_main_page():
+    driver = webdriver.Chrome()
     driver.get(Url.MAIN_PAGE)
 
-    return driver
+    yield driver
+
+    driver.quit()
